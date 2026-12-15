@@ -145,4 +145,4 @@ tests/
 - **Derived data and figures:** CC BY 4.0 (`LICENSE-DATA.md`). Source datasets keep their own terms.
 - **Citation:** see `CITATION.cff`.
 
-Research, analysis and design by David Oloyede.
+Research, analysis and design by David.
